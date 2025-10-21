@@ -1,0 +1,76 @@
+/* Simple CSS - Only Essential Styles */
+:root {
+    --primary: #6c63ff;
+    --secondary: #2ec4b6;
+}
+
+/* Basic Navbar Styling */
+.navbar-brand span {
+    color: var(--primary);
+}
+
+.nav-link.active {
+    color: var(--primary) !important;
+    font-weight: 600;
+}
+
+/* Profile Image */
+.profile-img {
+    border: 3px solid var(--primary);
+}
+
+/* Card Hover Effects */
+.card-hover {
+    transition: transform 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+}
+
+/* Progress Bar */
+.progress-bar {
+    background-color: var(--primary);
+}
+
+/* Timeline Basic Styles */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--primary);
+    opacity: 0.3;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.timeline-badge {
+    position: absolute;
+    left: -38px;
+    top: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: var(--primary);
+}
+
+.timeline-content {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.05);
+}
